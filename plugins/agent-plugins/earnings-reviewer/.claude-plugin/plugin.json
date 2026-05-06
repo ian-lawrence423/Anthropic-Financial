@@ -4,5 +4,6 @@
   "description": "Earnings call and filings to model update to note draft",
   "author": {
     "name": "Anthropic FSI"
-  }
+  },
+  "keywords": ["earnings", "equity research", "financial analysis", "model update", "morning note", "FSI"]
 }
